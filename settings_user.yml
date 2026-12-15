@@ -1,0 +1,8 @@
+# Extends the settings of Conan (they are merged with the built-in settings.yml, so the existing values are kept).
+#
+# Recent runners and developer machines have an Apple clang that is newer than the versions known by the Conan release
+# we use, in which case "conan profile detect" produces a profile that Conan then rejects with
+# "Invalid setting '21' is not a valid 'settings.compiler.version' value".
+compiler:
+    apple-clang:
+        version: ["18", "18.0", "19", "19.0", "20", "20.0", "21", "21.0"]
