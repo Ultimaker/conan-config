@@ -7,15 +7,15 @@
    "recipes_only": true
   },
   {
-   "name": "cura-conan2",
+   "name": "cura",
    "url": "https://conan.ultimaker.com/api/packages/cura/conan",
    "verify_ssl": true
   },
   {
-   "name": "cura-private-conan2",
+   "name": "cura-private",
    "url": "https://conan.ultimaker.com/api/packages/cura-private/conan",
    "verify_ssl": true,
-   "disabled": false
+   "disabled": true
   }
  ]
 }
